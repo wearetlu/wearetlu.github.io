@@ -1,6 +1,6 @@
 <html>
 <head>
-	<title>The AAAA Games BETA 1 - HTML / Web Player</title>
+	<title>The AAAA Games - Jam Version [vAmigaWeb]</title>
 <script src="https://vAmigaWeb.github.io/js/vAmigaWeb_player.js"></script>
 <style>
 	body {
@@ -41,7 +41,7 @@
 		  port2:true,
 		  gpu:true,
 		  display:'narrow',
-		  startup_script: `hd_mount_list=['AAAA_Beta_1.hdf'];
+		  startup_script: `hd_mount_list=['AAAA_Jam.hdf'];
 		  on_ready_to_run=()=>{
 			  wasm_configure('CPU_REVISION','2');
 			  wasm_configure('CPU_OVERCLOCKING','2');
@@ -62,7 +62,7 @@
 			  on_hdr_step=()=>{};
 		  }
 		  `,
-		  url:'https://wearetlu.net/aaaa/zip/AAAA_Beta_1.hdf.zip'
+		  url:'https://wearetlu.net/aaaa/zip/AAAA_Jam.hdf.zip'
 		};
 		
 		vAmigaWeb_player.load(this,encodeURIComponent(JSON.stringify(config)));
